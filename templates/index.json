@@ -1,0 +1,129 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_BmnkAU": {
+      "type": "custom-liquid",
+      "blocks": {
+        "row_C6y3AC": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/section_image_2.png",
+            "image_border_radius": 16,
+            "layout": "text_first",
+            "media_width": 590,
+            "info_width": 510,
+            "title_color": "#185676",
+            "title": "Quality guarantee",
+            "description": "<h6>Two of our core brand values are quality </h6><h6>& trust, which is why everything we do is</h6><h6> built on a foundation of excellence &</h6><h6> transparency. Our products are -</h6>",
+            "logo_width": 300,
+            "icon1": "shopify://shop_images/Group.svg",
+            "benefit_icon_width_1": 52,
+            "benefit_icon_width_mobile_1": 40,
+            "benefit_text_1": "",
+            "benefit_icon_width_2": 52,
+            "benefit_icon_width_mobile_2": 40,
+            "benefit_text_2": "",
+            "benefit_icon_width_3": 52,
+            "benefit_icon_width_mobile_3": 40,
+            "benefit_text_3": "",
+            "benefit_icon_width_4": 52,
+            "benefit_icon_width_mobile_4": 40,
+            "benefit_text_4": "",
+            "btn_label": "shop  bestsellers",
+            "btn_link": "shopify://collections"
+          }
+        },
+        "row_GDtjE6": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/section_image_1.png",
+            "image_border_radius": 20,
+            "layout": "image_first",
+            "media_width": 590,
+            "info_width": 525,
+            "title_color": "#004262",
+            "title": "<strong>Why thousands elevate their evenings with Zooz?</strong>",
+            "description": "",
+            "logo_width": 100,
+            "benefit_icon_1": "shopify://shop_images/Moon.svg",
+            "benefit_icon_width_1": 56,
+            "benefit_icon_width_mobile_1": 43,
+            "benefit_text_1": "<p>You want <strong>crystal-clear focus</strong> for social situations without the alcohol fog<br/></p>",
+            "benefit_icon_2": "shopify://shop_images/bed.svg",
+            "benefit_icon_width_2": 52,
+            "benefit_icon_width_mobile_2": 47,
+            "benefit_text_2": "<p>You want <strong>sustained energy</strong> that doesn't crash at 9pm</p>",
+            "benefit_icon_3": "shopify://shop_images/mushroom.svg",
+            "benefit_icon_width_3": 56,
+            "benefit_icon_width_mobile_3": 49,
+            "benefit_text_3": "<p>You love <strong>sophisticated drinks</strong> but hate feeling rough tomorrow</p>",
+            "benefit_icon_4": "shopify://shop_images/cup.svg",
+            "benefit_icon_width_4": 52,
+            "benefit_icon_width_mobile_4": 49,
+            "benefit_text_4": "<p>You want to <strong>feel confident</strong> and sharp at events without the hangover</p>",
+            "btn_label": "",
+            "btn_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_C6y3AC",
+        "row_GDtjE6"
+      ],
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.single-row:first-of-type .ost-title.h1 {max-width: 180px; } .ost-benefit-item:last-child p {max-width: 210px; } .single-row:nth-child(2) .ost-title {text-align: center; }}"
+      ],
+      "name": "Zooz Multi-Row",
+      "settings": {
+        "custom_background": "linear-gradient(180deg, #FFC3A9 0%, #FFEDE4 100%)",
+        "benefit_bg": "#fcac88",
+        "padding_top": 100,
+        "padding_bottom": 95,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 52,
+        "mobile_img_height": 360
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "collection": "all",
+        "products_to_show": 8,
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_BmnkAU",
+    "featured_collection"
+  ]
+}
