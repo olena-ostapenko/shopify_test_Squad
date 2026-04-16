@@ -1,5 +1,6 @@
 {{ 'component-image-with-text.css' | asset_url | stylesheet_tag }}
 
+
 {%- style -%}
 /* ==========================================================================
    1. GLOBAL & VARIABLES
@@ -21,6 +22,7 @@
 #shopify-section-{{ section.id }} .page-width {
   max-width: 1200px;
   margin: 0 auto;
+  box-sizing: border-box; 
 }
 
 #shopify-section-{{ section.id }} .multi-row-container {
@@ -31,22 +33,33 @@
 
 @media screen and (min-width: 750px) {
     #shopify-section-{{ section.id }} .page-width {
-        padding: 0;
+        padding: 0 2rem; 
     }
 }
 
 @media screen and (min-width: 1001px) {
   #shopify-section-{{ section.id }} .single-row {
     display: grid;
-    grid-template-columns: var(--media-width) var(--info-width) !important;
-    column-gap: 80px;
+    grid-template-columns: 1fr 1fr !important; 
+    column-gap: 40px;
     align-items: center;
     justify-content: center;
+    width: 100%;
+  }
+
+  #shopify-section-{{ section.id }} .zooz-col-media {
+    max-width: calc(var(--media-width) * 1px);
+    width: 100%;
+  }
+
+  #shopify-section-{{ section.id }} .zooz-col-info {
+    max-width: calc(var(--info-width) * 1px);
+    width: 100%;
   }
 
   /* Reverse */
   #shopify-section-{{ section.id }} .single-row--reverse {
-    grid-template-columns: var(--info-width) var(--media-width) !important;
+    grid-template-columns: 1fr 1fr !important;
   }
 
   #shopify-section-{{ section.id }} .single-row--reverse .zooz-col-media {
@@ -59,14 +72,20 @@
   }
 
   .mobile-only-image { display: none !important; }
+
+  @media screen and (min-width: 1300px) {
+    #shopify-section-{{ section.id }} .single-row {
+      column-gap: 80px;
+    }
+  }
 }
 
 /* ==========================================================================
    3. ELEMENTS STYLES 
    ========================================================================== */
-/* Image */
 .single-row__image-wrapper img {
   width: 100%;
+  max-width: 100%;
   height: auto;
   border-radius: var(--image-radius, 20px);
   display: block;
@@ -160,9 +179,14 @@
     flex-direction: column !important;
     gap: 0 !important;
   }
+  
+  #shopify-section-{{ section.id }} .page-width {
+    padding: 0 1.5rem; /* Паддінги для мобілки */
+  }
+
   #shopify-section-{{ section.id }} .multi-row-container {
-  gap: 4.2rem;
-}
+    gap: 4.2rem;
+  }
 
   .zooz-col-media { display: none !important; }
 
@@ -186,7 +210,6 @@
     flex-direction:column; 
   }
 
-  /* Benefits Mobile */
   .ost-icon-row { justify-content: center; }
   .ost-benefit-list { gap: 14px; }
   
